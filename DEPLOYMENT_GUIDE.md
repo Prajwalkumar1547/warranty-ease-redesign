@@ -11,6 +11,7 @@ We recommend **[Render](https://render.com)** because:
 - ✅ **Runs Docker automatically** (pre-configured with PaddleOCR)
 - ✅ **Free automatic SSL/HTTPS** (`https://...`)
 - ✅ **Zero server maintenance** (connects directly to your GitHub repo)
+- ✅ **Automatic rebuilds** whenever you push updates to GitHub
 
 ---
 
